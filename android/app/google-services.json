@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576738905554",
+    "project_id": "my-finance-app-79231",
+    "storage_bucket": "my-finance-app-79231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576738905554:android:c2f342e00178f31a728c0b",
+        "android_client_info": {
+          "package_name": "com.example.keuangan_pribadi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJfNVxXgMCb-Vl2rJaJuyWIJgBtUTROc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
